@@ -275,6 +275,19 @@ The same research loop can keep improving as its collection of skills, tools and
 
 [MIT](LICENSE). Dataset provenance and embedded notices are described with the [supplied samples](datasets/sample/README.md).
 
+
+If you use **algomini** in your research or projects, please cite this repository:
+
+```bibtex
+@software{kaliutau2026algomini,
+  author       = {Kaliutau, Aliaksei},
+  title        = {{ Algomini: An Automated Discovery of Novel Compression Algorithms}},
+  year         = {2026},
+  url          = {https://github.com/akaliutau/algomini},
+  note         = {GitHub repository}
+}
+```
+
 ---
 
 *Algomini: make every byte count.*
