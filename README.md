@@ -279,7 +279,7 @@ The same research loop can keep improving as its collection of skills, tools and
 If you use **algomini** in your research or projects, please cite this repository:
 
 ```bibtex
-@software{kaliutau2026algomini,
+@misc{kaliutau2026algomini,
   author       = {Kaliutau, Aliaksei},
   title        = {{ Algomini: An Automated Discovery of Novel Compression Algorithms}},
   year         = {2026},
